@@ -1,0 +1,416 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>ATOM ROASTERY — Crafted for Your Moments</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link
+        href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500;1,600&family=Manrope:wght@400;500;600;700;800&family=Noto+Sans+Armenian:wght@400;500;600;700&display=swap"
+        rel="stylesheet">
+
+        &family=Noto+Serif+Armenian:wght@500;600
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header class="header">
+    <a href="#home" class="logo">
+        <span class="logo-main">ATOM</span>
+        <span class="logo-sub">ROASTERY</span>
+    </a>
+
+    <nav class="navbar" id="navbar">
+        <a href="#home" data-en="Home" data-hy="Գլխավոր">Home</a>
+        <a href="#about" data-en="Our Story" data-hy="Մեր մասին">Our Story</a>
+        <a href="#products" data-en="Coffee" data-hy="Սուրճեր">Coffee</a>
+        <a href="#contact" data-en="Contact" data-hy="Կապ">Contact</a>
+    </nav>
+
+    <div class="header-actions">
+
+        <div class="language-switcher">
+            <button class="language-btn" id="languageBtn">
+                🇬🇧 EN <span>⌄</span>
+            </button>
+
+            <div class="language-dropdown">
+                <button class="language-option" data-language="en">
+                    🇬🇧 English
+                </button>
+                <button class="language-option" data-language="hy">
+                    🇦🇲 Հայերեն
+                </button>
+                
+            </div>
+        </div>
+<div class="section-label" data-en="THE ATOM SELECTION" data-hy="ATOM-Ի ԸՆՏՐԱՆԻ">THE ATOM SELECTION</div>
+<button class="editorial-add add-btn" data-product="Classic Espresso" data-price="550"
+        data-en="+ Add to bag" data-hy="+ Ավելացնել զամբյուղ">+ Add to bag</button>
+        <div class="bag-wrapper">
+            <button class="cart-btn" id="cartBtn">
+                <span data-en="Bag" data-hy="Զամբյուղ">Bag</span>
+                <span id="cartCount">0</span>
+            </button>
+
+            <div class="bag-dropdown" id="bagDropdown">
+
+                <div class="bag-heading">
+                    <h3 data-en="Your bag" data-hy="Քո զամբյուղը">
+                        Your bag
+                    </h3>
+                    <span>ATOM ROASTERY</span>
+                </div>
+
+                <div id="cartItems"></div>
+
+                <div class="cart-empty" id="cartEmpty">
+                    <span>☕</span>
+                    <p data-en="Your bag is empty"
+                       data-hy="Զամբյուղդ դատարկ է">
+                        Your bag is empty
+                    </p>
+                </div>
+
+                <div class="bag-bottom">
+                    <div class="bag-total">
+                        <span data-en="Total" data-hy="Ընդհանուր">Total</span>
+                        <strong id="cartTotal">0 ֏</strong>
+                    </div>
+
+                    <button class="checkout-btn" id="checkoutBtn"
+                        data-en="ORDER NOW →"
+                        data-hy="ՊԱՏՎԻՐԵԼ →">
+                        ORDER NOW →
+                    </button>
+                </div>
+
+            </div>
+        </div>
+
+    </div>
+
+    <button class="menu-toggle" id="menuToggle">☰</button>
+</header>
+
+
+    <main>
+
+        <section class="hero" id="home">
+
+            <div class="hero-content">
+
+                <div class="eyebrow">
+                    <span></span>
+                    SPECIALTY COFFEE · EST. 2026
+                </div>
+
+                <h1 data-en="Coffee is an art. <br> Make it <i>yours.</i>"
+                    data-hy="Սուրճը արվեստ է։ <br> Դարձրու այն <i>քոնը։</i>">
+                    Coffee is an art. <br> Make it <i>yours.</i>
+                </h1>
+
+                <p class="hero-description"
+                    data-en="Discover exceptional coffee, carefully selected beans and unforgettable moments. Welcome to ATOM."
+                    data-hy="Բացահայտիր բացառիկ սուրճը, խնամքով ընտրված հատիկներն ու անմոռանալի պահերը։ Բարի գալուստ ATOM։">
+
+                    Discover exceptional coffee, carefully selected
+                    beans and unforgettable moments. Welcome to ATOM.
+                </p>
+
+                <div class="hero-buttons">
+                    <a href="#products" class="primary-btn" data-en="Explore Coffee →" data-hy="Բացահայտել սուրճերը →">
+                        Explore Coffee →
+                    </a>
+
+                    <a href="#about" class="text-btn" data-en="Discover our story" data-hy="Մեր պատմությունը">
+                        Discover our story
+                    </a>
+                </div>
+
+                <div class="hero-note">
+                    <span>01</span>
+                    <span>CRAFTED WITH PASSION</span>
+                </div>
+
+            </div>
+
+            <div class="hero-visual">
+
+                <div class="orbit orbit-one"></div>
+                <div class="orbit orbit-two"></div>
+                <div class="orbit orbit-three"></div>
+
+                <div class="bean">
+                    <div class="bean-line"></div>
+                </div>
+
+                <div class="visual-caption">
+                    <span>PURE ENERGY</span>
+                    <span>01 / ATOM</span>
+                </div>
+
+            </div>
+
+        </section>
+        <section class="coffee-marquee">
+            <div class="marquee-track">
+                <div class="marquee-content">
+                    <span>COME FOR YOUR COFFEE</span>
+                    <span class="coffee-icon">🧋</span>
+                    <span>STAY FOR THE MOMENTS</span>
+                    <span class="coffee-icon">✳</span>
+                    <span>GOOD COFFEE, GOOD MOOD</span>
+                    <span class="coffee-icon">🧋</span>
+                    <span>BREW YOUR HAPPINESS</span>
+                    <span class="coffee-icon">✳</span>
+                </div>
+
+                <div class="marquee-content" aria-hidden="true">
+                    <span>COME FOR YOUR COFFEE</span>
+                    <span class="coffee-icon">🧋</span>
+                    <span>STAY FOR THE MOMENTS</span>
+                    <span class="coffee-icon">✳</span>
+                    <span>GOOD COFFEE, GOOD MOOD</span>
+                    <span class="coffee-icon">🧋</span>
+                    <span>BREW YOUR HAPPINESS</span>
+                    <span class="coffee-icon">✳</span>
+                </div>
+            </div>
+        </section>
+
+
+
+        <section class="about" id="about">
+
+            <div class="about-layout">
+
+                <!-- LEFT: IMAGE -->
+                <div class="about-visual">
+                    <div class="about-image-main">
+                        <img src="https://images.unsplash.com/photo-1442512595331-e89e73853f31?auto=format&fit=crop&w=1200&q=85"
+                            alt="Freshly prepared specialty coffee" loading="lazy">
+                    </div>
+
+                    <div class="about-image-note">
+                        <span>ATOM</span>
+                        <small>ROASTERY · EST. 2026</small>
+                    </div>
+
+                    <div class="about-image-caption">
+                        <span>01</span>
+                        <span>THE ART OF COFFEE</span>
+                    </div>
+                </div>
+
+                <!-- RIGHT: STORY -->
+                <div class="about-content">
+
+                    <div class="section-label" data-en="THE ATOM EXPERIENCE" data-hy="ATOM-Ի ՓՈՐՁԱՌՈՒԹՅՈՒՆԸ">
+                        THE ATOM EXPERIENCE
+                    </div>
+
+                    <h2 data-en="More than just <i>coffee.</i>" data-hy="Ավելին, քան պարզապես <i>սուրճ։</i>">
+                        More than just <i>coffee.</i>
+                    </h2>
+
+                    <p class="about-description"
+                        data-en="We believe the best moments are made of little things. The aroma of freshly roasted beans, the first sip of your favorite coffee, and a moment just for yourself. At ATOM, every cup is crafted to make those moments special."
+                        data-hy="Մենք հավատում ենք, որ լավագույն պահերը կազմված են փոքրիկ մանրուքներից։ Թարմ բոված սուրճի բույրը, սիրելի սուրճի առաջին կումը և մի պահ՝ միայն քեզ համար։ ATOM-ում յուրաքանչյուր բաժակ ստեղծվում է այդ պահերը յուրահատուկ դարձնելու համար։">
+                        We believe the best moments are made of little things.
+                        The aroma of freshly roasted beans, the first sip of your
+                        favorite coffee, and a moment just for yourself.
+                        At ATOM, every cup is crafted to make those moments special.
+                    </p>
+
+                    <a href="#products" class="about-link" data-en="DISCOVER OUR COFFEE"
+                        data-hy="ԲԱՑԱՀԱՅՏԻՐ ՄԵՐ ՍՈՒՐՃԸ">
+                        DISCOVER OUR COFFEE
+                        <span>↗</span>
+                    </a>
+
+                    <div class="about-features">
+
+                        <div class="about-feature">
+                            <span class="feature-number">01</span>
+                            <div>
+                                <h3 data-en="Quality first" data-hy="Որակը՝ առաջին տեղում">
+                                    Quality first
+                                </h3>
+                                <p data-en="Carefully selected beans" data-hy="Խնամքով ընտրված հատիկներ">
+                                    Carefully selected beans
+                                </p>
+                            </div>
+                        </div>
+
+                        <div class="about-feature">
+                            <span class="feature-number">02</span>
+                            <div>
+                                <h3 data-en="Freshly roasted" data-hy="Թարմ բոված սուրճ">
+                                    Freshly roasted
+                                </h3>
+                                <p data-en="Freshness in every cup" data-hy="Թարմություն յուրաքանչյուր բաժակում">
+                                    Freshness in every cup
+                                </p>
+                            </div>
+                        </div>
+
+                        <div class="about-feature">
+                            <span class="feature-number">03</span>
+                            <div>
+                                <h3 data-en="Made with passion" data-hy="Ստեղծված սիրով">
+                                    Made with passion
+                                </h3>
+                                <p data-en="Crafted for your moments" data-hy="Ստեղծված քո պահերի համար">
+                                    Crafted for your moments
+                                </p>
+                            </div>
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <section class="products" id="products">
+
+
+            <div class="products-heading">
+                <div>
+                    <div class="section-label">THE ATOM SELECTION</div>
+                    <h2 data-en="Coffee, made <i>beautiful.</i>" data-hy="Սուրճ՝ ստեղծված <i>հաճույքի համար։</i>">
+                        Coffee, made <i>beautiful.</i>
+                    </h2>
+                    <p class="collection-subtitle">
+                        A little moment of pleasure in every cup.
+                    </p>
+                </div>
+                <span class="product-count">01 — 04 / SIGNATURE DRINKS</span>
+            </div>
+
+            <div class="editorial-grid">
+
+                <article class="editorial-card featured">
+                    <div class="editorial-image">
+                        <img src="https://images.unsplash.com/photo-1510707577719-ae7c14805e3a?auto=format&fit=crop&w=1200&q=85"
+                            alt="Classic Espresso coffee" loading="lazy">
+                        <span class="product-tag">01 / BESTSELLER</span>
+                    </div>
+                    <div class="editorial-info">
+                        <div>
+                            <h3>Classic Espresso</h3>
+                            <p>Rich · Bold · Smooth</p>
+                        </div>
+                        <span class="price">550 ֏</span>
+                    </div>
+                    <button class="editorial-add add-btn" data-product="Classic Espresso" data-price="550">+ Add to
+                        bag</button>
+                </article>
+
+                <article class="editorial-card">
+                    <div class="editorial-image">
+                        <img src="https://images.squarespace-cdn.com/content/v1/65c00ae7d84c9d6ee79a810d/0bbe1922-7ae1-44ff-af3d-bdd863ac3828/Coffee%2Bsocials-22.png"
+                            alt="Vanilla Latte" loading="lazy">
+                        <span class="product-tag">02 / FAVORITE</span>
+                    </div>
+                    <div class="editorial-info">
+                        <div>
+                            <h3>Vanilla Latte</h3>
+                            <p>Soft · Creamy · Sweet</p>
+                        </div>
+                        <span class="price">850 ֏</span>
+                    </div>
+                    <button class="editorial-add add-btn" data-product="Vanilla Latte" data-price="850">+ Add to
+                        bag</button>
+                </article>
+
+                <article class="editorial-card">
+                    <div class="editorial-image">
+                        <img src="https://choosekos.com/cdn/shop/files/KOS-007_3024x.jpg?v=1682956600"
+                            alt="Caramel Macchiato" loading="lazy">
+                        <span class="product-tag">03 / SIGNATURE</span>
+                    </div>
+                    <div class="editorial-info">
+                        <div>
+                            <h3>Caramel Macchiato</h3>
+                            <p>Sweet · Rich · Balanced</p>
+                        </div>
+                        <span class="price">950 ֏</span>
+                    </div>
+                    <button class="editorial-add add-btn" data-product="Caramel Macchiato" data-price="950">+ Add to
+                        bag</button>
+                </article>
+
+                <article class="editorial-card wide-card">
+                    <div class="editorial-image">
+                        <img src="https://sunnyday.co/cdn/shop/files/SUNNYDAY_STUDIO1430copy_b1c7acd2-a78d-40bb-9f88-340373a333c5.jpg?v=1746881462&width=1000"
+                            alt="Cold Brew coffee" loading="lazy">
+                        <span class="product-tag">04 / REFRESHING</span>
+                    </div>
+                    <div class="editorial-info">
+                        <div>
+                            <h3>Cold Brew</h3>
+                            <p>Fresh · Smooth · Bold</p>
+                        </div>
+                        <span class="price">750 ֏</span>
+                    </div>
+                    <button class="editorial-add add-btn" data-product="Cold Brew" data-price="750">+ Add to
+                        bag</button>
+                </article>
+
+            </div>
+
+
+        </section>
+
+        <section class="delivery">
+            <div>
+                <div class="section-label">YOUR COFFEE, YOUR WAY</div>
+                <h2 data-en="Good coffee.<br>Delivered to <i>you.</i>" data-hy="Համեղ սուրճ։<br>Առաքված <i>քեզ։</i>">
+                    Good coffee.<br>Delivered to <i>you.</i>
+                </h2>
+                <p data-en="Your favorite ATOM coffee, wherever you are."
+                    data-hy="Քո սիրելի ATOM սուրճը՝ այնտեղ, որտեղ դու ես։">
+                    Your favorite ATOM coffee, wherever you are.
+                </p>
+            </div>
+
+            <a href="#products" class="primary-btn" data-en="Order now →" data-hy="Պատվիրել հիմա →">
+                Order now →
+            </a>
+        </section>
+
+    </main>
+
+    <footer id="contact">
+
+        <a href="#home" class="logo">
+            <span class="logo-main">ATOM</span>
+            <span class="logo-sub">ROASTERY</span>
+        </a>
+
+        <p>CRAFTED FOR YOUR MOMENTS.</p>
+
+        <span class="copyright">
+            © 2026 ATOM ROASTERY
+        </span>
+
+    </footer>
+
+    <div class="toast" id="toast">Added to your bag!</div>
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
